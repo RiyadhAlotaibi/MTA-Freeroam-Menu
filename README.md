@@ -6,31 +6,39 @@
   <img src="https://img.shields.io/badge/UI-HTML%20%2F%20CSS-C8F58A?style=flat-square&labelColor=0C120E" alt="HTML UI"/>
 </p>
 
-A freeroam menu for **Multi Theft Auto: San Andreas** servers. The interface is built in HTML and CSS and rendered in game through a CEF browser, with Lua on the client and server.
+<div dir="rtl">
 
-![Freeroam menu](https://user-images.githubusercontent.com/60513427/224580932-f3d5a8b2-4262-4ea8-bd8e-b91312ebb009.png)
+قائمة freeroam لخوادم **Multi Theft Auto: San Andreas**. الواجهة مبنية بـ HTML وCSS، وتظهر داخل اللعبة عبر متصفح CEF، مع Lua على جهتي العميل والخادم.
 
-## Install
+![قائمة freeroam](https://user-images.githubusercontent.com/60513427/224580932-f3d5a8b2-4262-4ea8-bd8e-b91312ebb009.png)
 
-1. Copy this folder into your server's `mods/deathmatch/resources/` directory, for example as `[gameplay]/freeroam-menu`.
-2. Start it from the server console:
+## التثبيت
 
-   ```
-   refresh
-   start freeroam-menu
-   ```
+</div>
 
-3. Add `<resource src="freeroam-menu" startup="1" />` to `mtaserver.conf` to start it with the server.
+1. انسخ هذا المجلد إلى مجلد <span dir="ltr">`mods/deathmatch/resources/`</span> في خادمك، مثلا باسم <span dir="ltr">`[gameplay]/freeroam-menu`</span>.
+2. شغّله من console الخادم:
 
-## Files
+```
+refresh
+start freeroam-menu
+```
 
-| File | Role |
-|:---|:---|
-| `meta.xml` | Resource manifest |
-| `s.lua` | Server logic |
-| `c.lua`, `root.lua` | Client logic and the in-game browser |
-| `index.html`, `style.css`, `MyFont.ttf` | Menu interface |
+3. أضف <span dir="ltr">`<resource src="freeroam-menu" startup="1" />`</span> إلى `mtaserver.conf` ليعمل تلقائيا مع تشغيل الخادم.
 
-## Author
+<div dir="rtl">
 
-Made by **Riyadh Alotaibi** ([@RiyadhAlotaibi](https://github.com/RiyadhAlotaibi)). Discord: `R2.`
+## الملفات
+
+| الملف | دوره |
+|---:|---:|
+| `meta.xml` | ملف تعريف الـ resource |
+| `s.lua` | منطق الخادم |
+| `c.lua`، `root.lua` | منطق جهة العميل (client) والمتصفح داخل اللعبة |
+| `index.html`، `style.css`، `MyFont.ttf` | واجهة القائمة |
+
+## المطور
+
+من تطوير **Riyadh Alotaibi** ([@RiyadhAlotaibi](https://github.com/RiyadhAlotaibi)). حسابه على Discord: <span dir="ltr">`R2.`</span>
+
+</div>
